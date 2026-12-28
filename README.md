@@ -5,6 +5,8 @@ A Futuristic Open-World 3D Game | Nova City — 2095
 NEON HORIZON is an AI-assisted game development project focused on creating an immersive futuristic open-world experience for Android.
 
 🎮 About the Game
+![NEON-HORIZON Gameplay](Screenshots/Screenshot_2026-12-27-23-31-59-65_653f2d6f0c14415f40b50121f34f510c.jpg)
+
 
 Explore Nova City, a futuristic mega-city set in 2095. Discover advanced technology, interact with citizens, drive futuristic vehicles and experience an evolving city.
 
